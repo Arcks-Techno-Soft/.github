@@ -1,7 +1,7 @@
 <!-- PROJECT LOGO -->
 <p align="center">
-  <a href="https://github.com/calcom/cal.com">
-   <img src="https://user-images.githubusercontent.com/8019099/210054112-5955e812-a76e-4160-9ddd-58f2c72f1cce.png" alt="Logo">
+  <a href="https://github.com/calcom/cal.com">!
+   <img src="https://github.com/user-attachments/assets/d6f9c511-263a-4dd2-98f3-e8c905263d28" alt="Logo">
   </a>
 
   <h3 align="center">ARCKS, Inc.</h3>
